@@ -1,0 +1,38 @@
+[
+  {
+    "img": "work-1.webp",
+    "source_file": "b2/imgs/crouchs-royal-lawn-care-handyman-llc/0.jpg",
+    "width": 900,
+    "quality": 72,
+    "alt": "Close-up of a Crouch's Royal Lawn Care yard sign reading lawn and landscaping, with a phone number",
+    "by_owner": null,
+    "author": ""
+  },
+  {
+    "img": "work-2.webp",
+    "source_file": "b2/imgs/crouchs-royal-lawn-care-handyman-llc/6.jpg",
+    "width": 900,
+    "quality": 72,
+    "alt": "Photo labeled Before: a building almost hidden behind overgrown shrubs and small trees",
+    "by_owner": null,
+    "author": ""
+  },
+  {
+    "img": "work-3.webp",
+    "source_file": "b2/imgs/crouchs-royal-lawn-care-handyman-llc/4.jpg",
+    "width": 900,
+    "quality": 72,
+    "alt": "Photo labeled After: tan metal building with the brush cleared from its side, next to a wooden fence",
+    "by_owner": null,
+    "author": ""
+  },
+  {
+    "img": "work-4.webp",
+    "source_file": "b2/imgs/crouchs-royal-lawn-care-handyman-llc/2.jpg",
+    "width": 900,
+    "quality": 72,
+    "alt": "Photo labeled After: side of a tan metal garage with cleared ground and scattered rocks along its base",
+    "by_owner": null,
+    "author": ""
+  }
+]
